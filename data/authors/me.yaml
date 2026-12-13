@@ -1,116 +1,235 @@
 schema: hugoblox/author/v1
 slug: me
 is_owner: true
+
 name:
   display: Anjana Wijesekera
-  given: Anjana
+  given: Anjana Upendra
   family: Wijesekera
-  alternate: ''  # Example: 王伟
-  pronunciation: ''  # Example: Wáng Wěi
+  alternate: ''
+  pronunciation: ''
   pronouns: he/him
+
 postnominals:
   - PhD
-  - MIEEE
+
 status:
-  icon: "☕️"
-role: Senior AI Research Scientist
+  icon: "⚡"
+
+role: Electrical Engineer | Power System Studies
+
 bio: |
-  Alex Johnson is a Senior AI Research Scientist at Meta AI. His research
-  has been published in top conferences like NeurIPS and ICML, with over
-  10,000 citations. Alex is passionate about pushing the boundaries of AI
-  while ensuring ethical development.
+  I am an electrical engineer at WSP Canada, working in transmission
+  planning and power system studies. I completed my PhD in Electrical
+  and Computer Engineering at the University of Alberta, specializing
+  in power electronics and advanced power conversion systems.
+
+  My doctoral research focused on modular multilevel converters for
+  direct AC/AC power conversion using partial power processing.
+  This work involved mathematical modeling, control system design,
+  simulation, and experimental validation, resulting in multiple IEEE
+  publications and a U.S. patent application.
+
+  My broader interests include power system analysis, renewable energy
+  integration, grid modernization, and advanced power conversion
+  technologies. I particularly enjoy working on engineering problems
+  that connect research with practical industry applications.
 
 affiliations:
-  - name: Meta AI
-    url: https://ai.meta.com/
+  - name: WSP Canada
+    url: https://www.wsp.com/en-ca
 
 links:
-  - icon: at-symbol
-    url: mailto:alex.johnson@example.com
-    label: E-mail Me
-  - icon: brands/x
-    url: https://x.com/example
   - icon: brands/github
-    url: https://github.com/example
-  - icon: brands/linkedin
-    url: https://www.linkedin.com/in/example/
-  - icon: academicons/google-scholar
-    url: https://scholar.google.com/citations?user=example
-  - icon: academicons/orcid
-    url: https://orcid.org/0000-0002-1825-0097
+    url: https://github.com/anjana-93
+
+  # Uncomment and update the following links with your details.
+
+  # - icon: at-symbol
+  #   url: mailto:your-email@example.com
+  #   label: Email Me
+
+  # - icon: brands/linkedin
+  #   url: https://www.linkedin.com/in/your-profile/
+
+  # - icon: academicons/google-scholar
+  #   url: https://scholar.google.com/citations?user=YOUR_ID
+
+  # - icon: academicons/orcid
+  #   url: https://orcid.org/YOUR_ORCID
 
 interests:
-  - Large Language Models
-  - Computer Vision
-  - Reinforcement Learning
-  - AI Ethics
+  - Power System Studies
+  - Transmission Planning
+  - Power Electronics
+  - Modular Multilevel Converters
+  - Renewable Energy Integration
+  - Grid Modernization
+  - Microgrids and Energy Storage
 
 education:
-  - degree: PhD Computer Science
-    institution: Stanford University
-    start: 2015-09-01
-    end: 2019-06-30
+  - degree: PhD in Electrical and Computer Engineering
+    institution: University of Alberta
+    end: 2026-01-23
     summary: |
-      Thesis on scaling laws for neural language models. Published 5 papers in NeurIPS and ICML.
-    button:
-      text: Download dissertation
-      url: /resume.pdf
-      icon: hero/arrow-down-tray
-  - degree: MS Computer Science
-    institution: Carnegie Mellon University
-    start: 2013-09-01
-    end: 2015-05-31
-  - degree: BS Computer Science
-    institution: MIT
-    start: 2009-09-01
-    end: 2013-05-31
+      Edmonton, Alberta, Canada
+
+      **Thesis:** Partial Power Processing Modular Multilevel
+      Converters for Direct AC/AC Conversion.
+
+      **Supervisor:** Prof. Gregory J. Kish
+
+      Developed and experimentally validated a new class of modular
+      multilevel AC/AC converters using partial power processing.
+      The research involved converter topology development,
+      mathematical modeling, controller design, and hardware
+      implementation.
+
+  - degree: BSc in Engineering (Electrical and Electronic Engineering)
+    institution: University of Peradeniya
+    summary: |
+      Peradeniya, Sri Lanka
+
+      Undergraduate studies in electrical and electronic engineering,
+      including power systems, power electronics, electrical machines,
+      and control systems.
 
 experience:
-  - role: Senior AI Research Scientist
-    org: Meta AI
-    start: 2020-01-01
+  - role: Intermediate Electrical Engineer
+    org: WSP Canada
+    start: 2026-05-04
     summary: |
-      Leading research on multimodal AI systems. Contributed to Llama 2 and other open-source models.
-    button:
-      text: View portfolio
-      url: /
-      icon: hero/arrow-down-tray
-  - role: AI Research Intern
-    org: OpenAI
-    start: 2019-06-01
-    end: 2019-12-31
+      Edmonton, Alberta, Canada
+
+      **Transmission Planning and Power System Studies**
+
+      Working on power system studies and transmission planning
+      projects within the Energy, Resources and Industry division.
+
+      Areas of work include power system modeling, power flow
+      analysis, short-circuit studies, and system performance
+      assessments.
+
+  - role: Postdoctoral Fellow
+    org: University of Alberta
+    start: 2026-02-01
+    end: 2026-04-30
     summary: |
-      Worked on GPT-3 scaling. Co-authored paper on prompt engineering.
+      Edmonton, Alberta, Canada
+
+      Conducted research on the technical and economic feasibility
+      of renewable energy-based microgrids in cold-climate regions.
+
+      - Developed microgrid models using HOMER Pro.
+      - Evaluated solar PV, wind generation, and battery energy storage.
+      - Investigated system reliability and resilience during grid outages.
+      - Performed techno-economic and sensitivity analyses.
+
+  - role: Graduate Research Assistant
+    org: University of Alberta
+    end: 2026-01-23
+    summary: |
+      Edmonton, Alberta, Canada
+
+      Conducted doctoral research in power electronics under the
+      supervision of Prof. Gregory J. Kish.
+
+      - Developed modular multilevel converter topologies for direct AC/AC conversion.
+      - Developed time-averaged and dynamic phasor models.
+      - Designed control strategies for converter operation.
+      - Built and tested a 1.25 kW laboratory prototype.
+      - Published research in IEEE journals and international conferences.
+      - Contributed to a U.S. patent application.
+
+  - role: Research Assistant
+    org: University of Alberta and Hatch
+    summary: |
+      Conducted an industry collaborative research project with
+      Hatch through the Future Energy Systems program.
+
+      - Investigated AC converter technologies for electric arc furnaces.
+      - Characterized electrical load behavior of electric arc furnaces.
+      - Reviewed advanced direct AC/AC converter topologies.
+      - Compared converter technologies for industrial applications.
+
+  - role: Graduate Teaching Assistant
+    org: University of Alberta
+    summary: |
+      Supported undergraduate electrical engineering courses through
+      laboratory instruction, tutorials, grading, and student mentoring.
+
+      Courses included:
+
+      - ECE 202
+      - ECE 330
+      - ECE 433
 
 skills:
-  - name: Technical Skills
+  - name: Power System Analysis
     items:
+      - label: Power System Modeling
+        level: 4
+      - label: Power Flow Analysis
+        level: 4
+      - label: Short-Circuit Analysis
+        level: 3
+      - label: Transient Stability Analysis
+        level: 3
+      - label: Microgrid Modeling
+        level: 4
+
+  - name: Power Electronics
+    items:
+      - label: Converter Modeling and Analysis
+        level: 5
+      - label: Modular Multilevel Converters
+        level: 5
+      - label: Control System Design
+        level: 5
+      - label: Hardware Prototyping
+        level: 4
+      - label: Experimental Validation
+        level: 5
+
+  - name: Engineering Software
+    items:
+      - label: MATLAB and Simulink
+        level: 5
+      - label: PLECS
+        level: 5
+      - label: PSCAD
+        level: 4
+      - label: PowerWorld
+        level: 4
+      - label: PSS/E
+        level: 3
+      - label: HOMER Pro
+        level: 4
+      - label: Imperix
+        level: 5
+
+  - name: Programming and Research
+    items:
+      - label: MATLAB
+        level: 5
       - label: Python
+        level: 3
+      - label: LaTeX
         level: 5
-      - label: Machine Learning
+      - label: Technical Writing
         level: 5
-      - label: Cloud Computing
-        level: 4
-  - name: Research & Communication
-    items:
-      - label: Academic Writing
+      - label: Research and Development
         level: 5
-      - label: Conference Presentations
-        level: 4
-      - label: Grant Proposals
-        level: 4
+      - label: Technical Presentations
+        level: 5
 
 languages:
-  - name: English
+  - name: Sinhala
     level: 5
     label: Native
-  - name: Spanish
-    level: 4
+
+  - name: English
+    level: 5
     label: Fluent
 
-awards:
-  - title: Best Paper Award
-    awarder: NeurIPS
-    date: "2022-12-01"
-    summary: Awarded for groundbreaking work on efficient training of large models.
-    icon: hero/trophy
+awards: []
