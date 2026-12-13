@@ -66,13 +66,13 @@ links:
 
   # Personal profiles, optional
 
-   - icon: brands/instagram
-     url: https://www.instagram.com/anjana_wijesekera/
-     label: Instagram
+#   - icon: brands/instagram
+#    url: https://www.instagram.com/anjana_wijesekera/
+ #    label: Instagram
 
-   - icon: brands/strava
-     url: https://www.strava.com/athletes/1806633889
-     label: Strava
+#   - icon: brands/strava
+ #    url: https://www.strava.com/athletes/1806633889
+ #    label: Strava
 
 interests:
   - Power System Studies
