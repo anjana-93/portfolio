@@ -2,42 +2,60 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 
+# --------------------------------------------------
+# PERSONAL INFORMATION
+# --------------------------------------------------
+
 name:
-  display: Anjana Wijesekera
+  display: Anjana Wijesekera, PhD
   given: Anjana Upendra
   family: Wijesekera
   alternate: ''
   pronunciation: ''
-  pronouns: he/him
+  pronouns: ''
 
-postnominals:
-  - PhD
+postnominals: []
 
 status:
   icon: "⚡"
 
 role: Electrical Engineer | Power System Studies
 
+# --------------------------------------------------
+# PROFESSIONAL BIOGRAPHY
+# --------------------------------------------------
+
 bio: |
-  I am an electrical engineer at WSP Canada, working in transmission
-  planning and power system studies. I completed my PhD in Electrical
-  and Computer Engineering at the University of Alberta, specializing
-  in power electronics and advanced power conversion systems.
+  I am an electrical engineer at WSP Canada, based in Edmonton,
+  Alberta, working in transmission planning and power system studies.
 
-  My doctoral research focused on modular multilevel converters for
-  direct AC/AC power conversion using partial power processing.
-  This work involved mathematical modeling, control system design,
-  simulation, and experimental validation, resulting in multiple IEEE
-  publications and a U.S. patent application.
+  I completed my PhD in Electrical and Computer Engineering at the
+  University of Alberta, specializing in power electronics and energy
+  systems. My doctoral research focused on developing modular
+  multilevel converters for direct AC/AC power conversion using
+  partial power processing. This work resulted in multiple IEEE
+  publications and a granted U.S. patent.
 
-  My broader interests include power system analysis, renewable energy
-  integration, grid modernization, and advanced power conversion
-  technologies. I particularly enjoy working on engineering problems
-  that connect research with practical industry applications.
+  My experience spans power system analysis, converter design,
+  mathematical modeling, control system development, and
+  experimental validation. I am particularly interested in how
+  advances in power electronics can contribute to renewable energy
+  integration and the modernization of electrical grids.
+
+  Outside of engineering, I enjoy playing rugby and soccer, hiking
+  in the Canadian Rockies, and exploring new places.
+
+# --------------------------------------------------
+# CURRENT AFFILIATION
+# --------------------------------------------------
 
 affiliations:
   - name: WSP Canada
     url: https://www.wsp.com/en-ca
+
+# --------------------------------------------------
+# PROFESSIONAL AND ACADEMIC PROFILES
+# --------------------------------------------------
 
 links:
   - icon: brands/linkedin
@@ -64,20 +82,48 @@ links:
     url: https://ualberta.scholaris.ca/items/bd38ef9d-b754-49f8-a992-33b84be59f5b
     label: PhD Thesis
 
+  - icon: hero/light-bulb
+    url: https://patents.google.com/patent/US12706548B2/en
+    label: US Patent
 
+  # Uncomment once you have selected a public email address.
+
+  # - icon: at-symbol
+  #   url: mailto:your-email@example.com
+  #   label: Email Me
+
+  # Optional personal profiles
+
+  # - icon: brands/instagram
+  #   url: https://www.instagram.com/anjana_wijesekera/
+  #   label: Instagram
+
+  # - icon: brands/strava
+  #   url: https://www.strava.com/athletes/1806633889
+  #   label: Strava
+
+# --------------------------------------------------
+# PROFESSIONAL AND RESEARCH INTERESTS
+# --------------------------------------------------
 
 interests:
-  - Power System Studies
+  - Power System Analysis
   - Transmission Planning
   - Power Electronics
   - Modular Multilevel Converters
   - Renewable Energy Integration
   - Grid Modernization
   - Microgrids and Energy Storage
+  - Modeling and Control of Power Converters
+
+# --------------------------------------------------
+# EDUCATION
+# --------------------------------------------------
 
 education:
   - degree: PhD in Electrical and Computer Engineering
     institution: University of Alberta
+    # start: YYYY-MM-DD
     end: 2026-01-23
     summary: |
       Edmonton, Alberta, Canada
@@ -91,100 +137,157 @@ education:
 
       Developed a novel modular multilevel AC/AC converter
       topology based on partial power processing for medium-
-      and high-voltage applications. The research involved
-      mathematical modeling, control system development,
+      and high-voltage applications.
+
+      The research involved converter topology development,
+      mathematical modeling, control system design,
       electromagnetic transient simulations, and experimental
       validation using a 1.25 kW laboratory prototype.
 
-      This work resulted in multiple IEEE publications and
-      a granted U.S. patent (US 12,706,548 B2).
+      This work resulted in multiple IEEE journal and conference
+      publications and a granted U.S. patent.
 
     button:
       text: View PhD Thesis
       url: https://ualberta.scholaris.ca/items/bd38ef9d-b754-49f8-a992-33b84be59f5b
       icon: hero/academic-cap
 
-  - degree: BSc in Engineering (Electrical and Electronic Engineering)
+  - degree: BSc in Electrical and Electronic Engineering
     institution: University of Peradeniya
+    # start: YYYY-MM-DD
+    # end: YYYY-MM-DD
     summary: |
       Peradeniya, Sri Lanka
 
-      Undergraduate studies in electrical and electronic engineering,
-      including power systems, power electronics, electrical machines,
-      and control systems.
+      Undergraduate studies in electrical and electronic
+      engineering, with a focus on power systems, power
+      electronics, electrical machines, and control systems.
+
+# --------------------------------------------------
+# PROFESSIONAL AND RESEARCH EXPERIENCE
+# --------------------------------------------------
 
 experience:
   - role: Intermediate Electrical Engineer
     org: WSP Canada
     start: 2026-05-04
     summary: |
-      Edmonton, Alberta, Canada
-
       **Transmission Planning and Power System Studies**
 
-      Working on power system studies and transmission planning
-      projects within the Energy, Resources and Industry division.
+      Edmonton, Alberta, Canada
 
-      Areas of work include power system modeling, power flow
-      analysis, short-circuit studies, and system performance
-      assessments.
+      Working within the Power Division of WSP Canada's
+      Energy, Resources and Industry business.
+
+      - Power system modeling and network analysis.
+      - Transmission planning and system performance assessments.
+      - Power flow and short-circuit studies.
+      - Preparation of engineering studies and technical reports.
+
+    button:
+      text: WSP Canada
+      url: https://www.wsp.com/en-ca
+      icon: hero/arrow-top-right-on-square
 
   - role: Postdoctoral Fellow
     org: University of Alberta
     start: 2026-02-01
     end: 2026-04-30
     summary: |
+      **ELITE Grid Research Laboratory**
+
       Edmonton, Alberta, Canada
 
       Conducted research on the technical and economic feasibility
-      of renewable energy-based microgrids in cold-climate regions.
+      of renewable energy-based microgrids in cold-climate regions
+      under the supervision of Prof. Yunwei Li.
 
       - Developed microgrid models using HOMER Pro.
-      - Evaluated solar PV, wind generation, and battery energy storage.
-      - Investigated system reliability and resilience during grid outages.
-      - Performed techno-economic and sensitivity analyses.
+      - Evaluated solar PV, wind generation, battery energy storage,
+        and conventional generation technologies.
+      - Investigated system reliability and resilience during grid
+        outages.
+      - Conducted techno-economic assessments and sensitivity analyses.
+      - Evaluated renewable energy penetration, lifecycle costs,
+        and greenhouse gas emissions.
 
   - role: Graduate Research Assistant
     org: University of Alberta
-    end: 2026-01-23
+    # start: YYYY-MM-DD
+    # end: YYYY-MM-DD
     summary: |
+      **Power Electronics and Power Systems Technologies Laboratory**
+
       Edmonton, Alberta, Canada
 
       Conducted doctoral research in power electronics under the
       supervision of Prof. Gregory J. Kish.
 
-      - Developed modular multilevel converter topologies for direct AC/AC conversion.
+      - Developed a new class of modular multilevel AC/AC converters
+        based on partial power processing.
+      - Established converter operating principles and
+        steady-state operating characteristics.
       - Developed time-averaged and dynamic phasor models.
-      - Designed control strategies for converter operation.
-      - Built and tested a 1.25 kW laboratory prototype.
-      - Published research in IEEE journals and international conferences.
-      - Contributed to a U.S. patent application.
+      - Designed closed-loop control strategies for voltage,
+        current, and power regulation.
+      - Conducted electromagnetic transient simulations.
+      - Designed, assembled, and tested a 1.25 kW laboratory prototype.
+      - Implemented real-time control using the Imperix platform.
+      - Published research in IEEE journals and international
+        conferences.
+      - Co-invented a patented modular multilevel AC/AC converter.
+
+    button:
+      text: View US Patent
+      url: https://patents.google.com/patent/US12706548B2/en
+      icon: hero/light-bulb
 
   - role: Research Assistant
     org: University of Alberta and Hatch
+    # start: YYYY-MM-DD
+    # end: YYYY-MM-DD
     summary: |
+      **Future Energy Systems Program**
+
+      Edmonton, Alberta, Canada
+
       Conducted an industry collaborative research project with
-      Hatch through the Future Energy Systems program.
+      Hatch investigating advanced AC converter technologies for
+      electric arc furnace applications.
 
-      - Investigated AC converter technologies for electric arc furnaces.
-      - Characterized electrical load behavior of electric arc furnaces.
-      - Reviewed advanced direct AC/AC converter topologies.
-      - Compared converter technologies for industrial applications.
+      - Characterized the electrical load behavior of electric
+        arc furnaces.
+      - Investigated advanced AC/AC power converter topologies.
+      - Compared converter technologies and their suitability
+        for industrial applications.
+      - Identified promising power conversion solutions for
+        electric arc furnace systems.
 
-  - role: Graduate Teaching Assistant
+  - role: Graduate Teaching Assistant and Laboratory Instructor
     org: University of Alberta
+    # start: YYYY-MM-DD
+    # end: YYYY-MM-DD
     summary: |
-      Supported undergraduate electrical engineering courses through
-      laboratory instruction, tutorials, grading, and student mentoring.
+      **Department of Electrical and Computer Engineering**
 
-      Courses included:
+      Edmonton, Alberta, Canada
+
+      Supported undergraduate engineering education through
+      laboratory instruction, tutorials, student mentoring,
+      and assessment.
+
+      Courses supported included:
 
       - ECE 202
       - ECE 330
       - ECE 433
 
+# --------------------------------------------------
+# TECHNICAL SKILLS
+# --------------------------------------------------
+
 skills:
-  - name: Power System Analysis
+  - name: Power Systems
     items:
       - label: Power System Modeling
         level: 4
@@ -194,17 +297,27 @@ skills:
         level: 3
       - label: Transient Stability Analysis
         level: 3
+      - label: Electromagnetic Transient Simulation
+        level: 4
       - label: Microgrid Modeling
+        level: 4
+      - label: Techno-Economic Analysis
         level: 4
 
   - name: Power Electronics
     items:
-      - label: Converter Modeling and Analysis
+      - label: Power Converter Design
         level: 5
       - label: Modular Multilevel Converters
         level: 5
+      - label: Mathematical Modeling
+        level: 5
+      - label: Dynamic Phasor Modeling
+        level: 5
       - label: Control System Design
         level: 5
+      - label: Real-Time Control Implementation
+        level: 4
       - label: Hardware Prototyping
         level: 4
       - label: Experimental Validation
@@ -221,6 +334,8 @@ skills:
       - label: PowerWorld
         level: 4
       - label: PSS/E
+        level: 3
+      - label: ASPEN OneLiner
         level: 3
       - label: HOMER Pro
         level: 4
@@ -241,14 +356,36 @@ skills:
         level: 5
       - label: Technical Presentations
         level: 5
+      - label: Data Analysis
+        level: 4
+
+# --------------------------------------------------
+# LANGUAGES
+# --------------------------------------------------
 
 languages:
-  - name: Sinhala
-    level: 5
-    label: Native
-
   - name: English
     level: 5
     label: Fluent
 
-awards: []
+  - name: Sinhala
+    level: 5
+    label: Native
+
+# --------------------------------------------------
+# AWARDS AND RECOGNITION
+# --------------------------------------------------
+
+awards:
+  - title: Shining Star Travel Grant
+    awarder: IEEE Canada
+    date: "2025-09-12"
+    summary: |
+      Received the Shining Star Travel Grant to attend the IEEE
+      Canada Students and Young Professionals Congress 2025
+      in Ontario, Canada.
+
+      Presented doctoral research during the poster session
+      and delivered a short talk on the role of IEEE in my
+      academic and professional journey.
+    icon: hero/trophy
