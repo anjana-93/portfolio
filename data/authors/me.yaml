@@ -40,23 +40,39 @@ affiliations:
     url: https://www.wsp.com/en-ca
 
 links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/anjanawije/
+    label: LinkedIn
+
+  - icon: academicons/google-scholar
+    url: "https://scholar.google.com/citations?user=sXCPsbYAAAAJ&hl=en"
+    label: Google Scholar
+
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0003-0447-8776
+    label: ORCID
+
+  - icon: academicons/researchgate
+    url: https://www.researchgate.net/profile/Anjana-Wijesekera
+    label: ResearchGate
+
   - icon: brands/github
     url: https://github.com/anjana-93
+    label: GitHub
 
-  # Uncomment and update the following links with your details.
+  - icon: hero/academic-cap
+    url: https://ualberta.scholaris.ca/items/bd38ef9d-b754-49f8-a992-33b84be59f5b
+    label: PhD Thesis
 
-  # - icon: at-symbol
-  #   url: mailto:your-email@example.com
-  #   label: Email Me
+  # Personal profiles, optional
 
-  # - icon: brands/linkedin
-  #   url: https://www.linkedin.com/in/your-profile/
+   - icon: brands/instagram
+     url: https://www.instagram.com/anjana_wijesekera/
+     label: Instagram
 
-  # - icon: academicons/google-scholar
-  #   url: https://scholar.google.com/citations?user=YOUR_ID
-
-  # - icon: academicons/orcid
-  #   url: https://orcid.org/YOUR_ORCID
+   - icon: brands/strava
+     url: https://www.strava.com/athletes/1806633889
+     label: Strava
 
 interests:
   - Power System Studies
@@ -74,16 +90,27 @@ education:
     summary: |
       Edmonton, Alberta, Canada
 
+      **Specialization:** Energy Systems
+
       **Thesis:** Partial Power Processing Modular Multilevel
-      Converters for Direct AC/AC Conversion.
+      Converters for Direct AC/AC Conversion
 
       **Supervisor:** Prof. Gregory J. Kish
 
-      Developed and experimentally validated a new class of modular
-      multilevel AC/AC converters using partial power processing.
-      The research involved converter topology development,
-      mathematical modeling, controller design, and hardware
-      implementation.
+      Developed a novel modular multilevel AC/AC converter
+      topology based on partial power processing for medium-
+      and high-voltage applications. The research involved
+      mathematical modeling, control system development,
+      electromagnetic transient simulations, and experimental
+      validation using a 1.25 kW laboratory prototype.
+
+      This work resulted in multiple IEEE publications and
+      a granted U.S. patent (US 12,706,548 B2).
+
+    button:
+      text: View PhD Thesis
+      url: https://ualberta.scholaris.ca/items/bd38ef9d-b754-49f8-a992-33b84be59f5b
+      icon: hero/academic-cap
 
   - degree: BSc in Engineering (Electrical and Electronic Engineering)
     institution: University of Peradeniya
