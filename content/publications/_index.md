@@ -7,6 +7,7 @@ design:
 
 sections:
   - block: markdown
+    id: publications-wide
     content:
       title: Publications
       subtitle: ''
